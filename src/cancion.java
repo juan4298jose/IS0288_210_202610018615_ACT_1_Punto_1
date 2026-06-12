@@ -2,13 +2,13 @@ public class cancion{
     private String nombre;
     private String cans;
     private double tiempo;
-    private int numeroCanciones=0;
+    private static int numeroCanciones = 0;
 
-    cancion(String nombre,String cans,duble tiempo,String numeroCancion){
+    cancion(String nombre,String cans,duble tiempo){
         this.nombre=nombre;
         this.cans=cans;
         this.tiempo=tiempo;
-        this.numeroCanciones=numeroCanciones;
+        numeroCanciones++;
     }
     
         public String getNombre(){
@@ -20,7 +20,7 @@ public class cancion{
      public double getTiempo(){
         return this.tiempo;
      }
-     public static int getNumeroCanciones(){
+     public  static int getNumeroCanciones(){
         return numeroCanciones;
 
 
@@ -35,8 +35,9 @@ public class cancion{
        public void setTiempo(double tiempo){
           this.tiempo=tiempo;
        }
-       public static void setNumeroCanciones(int numeroCanciones){
-          cancion.numeroCanciones=numeroCanciones;
+       public void setNumeroCanciones(int numeroCanciones){
+          this.numeroCanciones=numeroCanciones;
        }
+
 
 }
